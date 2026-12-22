@@ -1,5 +1,23 @@
 # Deployment
 
+## GitHub Pages static frontend
+
+The repository includes `.github/workflows/deploy-pages.yml`. GitHub Pages can host
+the exported frontend, but it cannot execute Next.js `/api/*` route handlers.
+The Pages build temporarily excludes `apps/web/app/api`; live sports/news/FPL
+proxies, authenticated server community/fantasy routes, AI routes and payments
+will not run on Pages.
+
+Configure repository Variables:
+
+- `NEXT_PUBLIC_SUPABASE_URL`
+- `NEXT_PUBLIC_SUPABASE_ANON_KEY`
+
+Enable GitHub Pages in repository Settings → Pages → Build and deployment →
+GitHub Actions. Push to `master` or run the workflow manually. Public data/API
+features require a Node-capable host (for example Vercel) or direct-browser
+provider integrations with correct CORS and public/publishable credentials.
+
 ## Web / Vercel
 
 Create a Vercel project rooted in `apps/web` or configure the monorepo root and Next.js root
