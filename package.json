@@ -1,0 +1,12 @@
+{
+  "name": "nivora-ai",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev:web": "npm run dev --workspace=@nivora/web",
+    "build:web": "npm run build --workspace=@nivora/web",
+    "start:web": "npm run start --workspace=@nivora/web",
+    "dev:mobile": "npm run start --workspace=@nivora/mobile",
+    "check": "npm run check --workspace=@nivora/shared"
+  }
+}

@@ -1,0 +1,3 @@
+{
+  "expo":{"name":"SPORTVERSE","slug":"sportverse","scheme":"sportverse","userInterfaceStyle":"dark","splash":{"backgroundColor":"#060817"},"android":{"package":"com.sportverse.app"},"ios":{"bundleIdentifier":"com.sportverse.app","supportsTablet":true},"plugins":[]}
+}
